@@ -10,3 +10,15 @@ rescan_notified
 __pycache__/
 *.pyc
 .venv/
+
+# --- hardened fork additions: runtime state must never be committed ---
+owner.json
+pending/
+processing/
+llm_history*
+*.bak-*
+update_offer.json
+version_notify.json
+quote_cache.json
+shared-context.md
+memory-events.jsonl
